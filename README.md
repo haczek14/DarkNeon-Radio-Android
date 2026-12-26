@@ -1,6 +1,6 @@
 # Dark Neon Radio by HACZEK
 
-Radio internetowe na Androida (z Android Auto) i Windows.
+Radio internetowe na Androida (z Android Auto).
 
 Najnowsze wersje do pobrania: zakładka **Releases** po prawej stronie.
 
