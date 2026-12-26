@@ -1,4 +1,4 @@
-# Dark Neon Radio by HACZEK
+DarkNeon-Radio-Android
 
 Radio internetowe na Androida (z Android Auto).
 
